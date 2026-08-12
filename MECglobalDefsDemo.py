@@ -1,0 +1,25 @@
+demo_code_length = 16
+demo_field_degree = 4
+demo_errors_per_sample = 3
+demo_train_samples = 4096
+demo_validation_samples = 512
+demo_test_samples = 512
+demo_hidden_dimension = demo_code_length + demo_field_degree*demo_errors_per_sample
+demo_hidden_layers = 5
+demo_epoch_count = 40
+demo_batch_size = 128
+demo_learning_rate = 0.01
+demo_seed = 7
+
+current_code_length = demo_code_length
+current_field_degree = demo_field_degree
+current_errors_per_sample = demo_errors_per_sample
+current_train_samples = demo_train_samples
+current_validation_samples = demo_validation_samples
+current_test_samples = demo_test_samples
+current_hidden_dimension = demo_hidden_dimension
+current_hidden_layers = demo_hidden_layers
+current_epoch_count = demo_epoch_count
+current_batch_size = demo_batch_size
+current_learning_rate = demo_learning_rate
+current_seed = demo_seed
